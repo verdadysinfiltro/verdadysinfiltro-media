@@ -89,3 +89,6 @@ Comprobar aquí antes de crear contenido: no repetir frases ni ideas casi iguale
 | 2026-11-28 | reel 13:35 (F5, cine) | Hoy sin prisa. / Tu paz también necesita tiempo. | posts/2026-11-28/reel-1335.mp4 |
 | 2026-11-28 | reel 20:35 (F5, clasico) | Es de madrugada. / Nada de lo que escribas ahora sale bien. | posts/2026-11-28/reel-2035.mp4 |
 | 2026-11-28 | story 20:35 | Este sábado cuídate tú primero. El resto puede esperar. | posts/2026-11-28/story-2035.jpg |
+| 2026-11-29 | reel 13:35 (F5, cine) | Domingo sin culpa. / Parar fue lo que tocaba. | posts/2026-11-29/reel-1335.mp4 |
+| 2026-11-29 | reel 20:35 (F5, clasico) | Terminó el domingo. / Y tú, todavía en pie. | posts/2026-11-29/reel-2035.mp4 |
+| 2026-11-29 | story 20:35 | Antes de dormir, respira hondo tres veces. Hoy ya hiciste bastante. | posts/2026-11-29/story-2035.jpg |

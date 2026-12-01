@@ -95,3 +95,6 @@ Comprobar aquí antes de crear contenido: no repetir frases ni ideas casi iguale
 | 2026-11-30 | reel 13:35 (F5, clasico) | Lunes otra vez. / Empiezas aunque tengas miedo. | posts/2026-11-30/reel-1335.mp4 |
 | 2026-11-30 | reel 20:35 (F5, cine) | Su nombre en pantalla. / Y el corazón aún acelera. | posts/2026-11-30/reel-2035.mp4 |
 | 2026-11-30 | story 20:35 | Mitad de lo que sientes no se ve. Hoy no hace falta explicarlo. | posts/2026-11-30/story-2035.jpg |
+| 2026-12-01 | reel 13:35 (F5, clasico) | Pediste ayuda hoy. / Eso requiere mucho coraje. | posts/2026-12-01/reel-1335.mp4 |
+| 2026-12-01 | reel 20:35 (F5, cine) | Hoy fue largo. / Y aun así llegaste. | posts/2026-12-01/reel-2035.mp4 |
+| 2026-12-01 | story 20:35 | Martes cumplido. Lo que quedó sin hacer puede esperar a mañana. | posts/2026-12-01/story-2035.jpg |

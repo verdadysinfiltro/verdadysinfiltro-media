@@ -98,3 +98,6 @@ Comprobar aquí antes de crear contenido: no repetir frases ni ideas casi iguale
 | 2026-12-01 | reel 13:35 (F5, clasico) | Pediste ayuda hoy. / Eso requiere mucho coraje. | posts/2026-12-01/reel-1335.mp4 |
 | 2026-12-01 | reel 20:35 (F5, cine) | Hoy fue largo. / Y aun así llegaste. | posts/2026-12-01/reel-2035.mp4 |
 | 2026-12-01 | story 20:35 | Martes cumplido. Lo que quedó sin hacer puede esperar a mañana. | posts/2026-12-01/story-2035.jpg |
+| 2026-12-02 | reel 13:35 (F5, cine) | Mitad de semana. / Ya cargaste lo más pesado. | posts/2026-12-02/reel-1335.mp4 |
+| 2026-12-02 | reel 20:35 (F5, clasico) | Releíste su último mensaje. / Buscando lo que no dijo. | posts/2026-12-02/reel-2035.mp4 |
+| 2026-12-02 | story 20:35 | Un mensaje sin responder no define cuánto vales. Descansa. | posts/2026-12-02/story-2035.jpg |

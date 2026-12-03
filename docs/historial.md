@@ -101,3 +101,6 @@ Comprobar aquí antes de crear contenido: no repetir frases ni ideas casi iguale
 | 2026-12-02 | reel 13:35 (F5, cine) | Mitad de semana. / Ya cargaste lo más pesado. | posts/2026-12-02/reel-1335.mp4 |
 | 2026-12-02 | reel 20:35 (F5, clasico) | Releíste su último mensaje. / Buscando lo que no dijo. | posts/2026-12-02/reel-2035.mp4 |
 | 2026-12-02 | story 20:35 | Un mensaje sin responder no define cuánto vales. Descansa. | posts/2026-12-02/story-2035.jpg |
+| 2026-12-03 | reel 13:35 (F5, cine) | Dijiste que no. / Y no te sentiste mal. | posts/2026-12-03/reel-1335.mp4 |
+| 2026-12-03 | reel 20:35 (F5, clasico) | Guardas todavía su chat. / Por si vuelve a hablar. | posts/2026-12-03/reel-2035.mp4 |
+| 2026-12-03 | story 20:35 | Hoy ya cuenta aunque no haya sido perfecto. Estar ya es bastante. | posts/2026-12-03/story-2035.jpg |

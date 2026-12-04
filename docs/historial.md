@@ -104,3 +104,6 @@ Comprobar aquí antes de crear contenido: no repetir frases ni ideas casi iguale
 | 2026-12-03 | reel 13:35 (F5, cine) | Dijiste que no. / Y no te sentiste mal. | posts/2026-12-03/reel-1335.mp4 |
 | 2026-12-03 | reel 20:35 (F5, clasico) | Guardas todavía su chat. / Por si vuelve a hablar. | posts/2026-12-03/reel-2035.mp4 |
 | 2026-12-03 | story 20:35 | Hoy ya cuenta aunque no haya sido perfecto. Estar ya es bastante. | posts/2026-12-03/story-2035.jpg |
+| 2026-12-04 | reel 13:35 (F5, clasico) | Viernes sin prisa. / Te lo ganaste a pulso. | posts/2026-12-04/reel-1335.mp4 |
+| 2026-12-04 | reel 20:35 (F5, cine) | Su chat está abierto. / Respira antes de enviar. | posts/2026-12-04/reel-2035.mp4 |
+| 2026-12-04 | story 20:35 | Viernes por la noche. Si hoy no escribiste, ya ganaste algo. | posts/2026-12-04/story-2035.jpg |
